@@ -1,4 +1,4 @@
-<--- adapted from OTTR wiki https://github.com/jhudsl/OTTR_Template/wiki --->
+Adapted from the [OTTR wiki](https://github.com/jhudsl/OTTR_Template/wiki)
 
 ### Create a repository from this template
 
@@ -8,6 +8,7 @@ In the upper right of the [landing page for this repository](https://github.com/
 
 Upon creating your repository, issues for getting your course started will be automatically filed in your repository. Go to `Issues` and you can follow them along to get set up. 
 
+
 ### Follow the [OTTR setup guide](https://github.com/jhudsl/OTTR_Template/wiki/Start-a-new-course)
 
 Follow the steps in the OTTR guide to set up your book or course, including enrolling your repository to receive updates from OTTR.
@@ -15,14 +16,14 @@ Follow the steps in the OTTR guide to set up your book or course, including enro
 
 ### Enroll your repository for AnVIL updates
 
-In addition to receiving updates from OTTR, you can receive updates from this AnVIL_Template repository.  By enrolling for updates you can make sure your book or course always has the latest version of any AnVIL-specific styling or customizations.  This helps maintain a consistent look and feel across all AnVIL books and courses.
+In addition to receiving updates from OTTR, you can receive updates from this AnVIL_Template repository.  By enrolling for updates you can make sure your book or course always has the latest version of any AnVIL-specific styling and customizations.  This helps maintain a consistent look and feel across all AnVIL books and courses, and enables you to make use of updated workflows.
 
 Whenever this repository has a new release, a pull request will be filed automatically to any downstream repositories that have registered for updates from this template.  You can then incorporate the updates (or not) at your convenience.
 
 To enroll in these automatic update pull requests, the new course's repository name will need to be added to this file in the original template
 
-1. Got to the [`.github/sync.yml`]() of the AnVIL_Template repository
-1. Add your repository's name where it says #NEW REPO HERE#, being careful to indent the same amount as the other repositories listed.
+1. Got to the [`.github/sync.yml`](https://github.com/jhudsl/AnVIL_Template/edit/main/.github/sync.yml) of the AnVIL_Template repository.
+1. Add your repository's name where it says `#NEW REPO HERE#`, being careful to indent the same amount as the other repositories listed.
 ![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/edit-sync.yml.png)
 1. Choose `Create a new branch for this commit and start a pull request.` Name the branch what you like.
 ![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/add-repo-sync.png)
