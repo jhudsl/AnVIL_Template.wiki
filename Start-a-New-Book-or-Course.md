@@ -22,7 +22,7 @@ Whenever this repository has a new release, a pull request will be filed automat
 
 To enroll in these automatic update pull requests, the new course's repository name will need to be added to this file in the original template
 
-1. Got to the [`.github/sync.yml`](https://github.com/jhudsl/AnVIL_Template/edit/main/.github/sync.yml) of the AnVIL_Template repository.
+1. Go to the [`.github/sync.yml`](https://github.com/jhudsl/AnVIL_Template/edit/main/.github/sync.yml) of the AnVIL_Template repository.
 1. Add your repository's name where it says `#NEW REPO HERE#`, being careful to indent the same amount as the other repositories listed.
 ![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/edit-sync.yml.png)
 1. Choose `Create a new branch for this commit and start a pull request.` Name the branch what you like.
