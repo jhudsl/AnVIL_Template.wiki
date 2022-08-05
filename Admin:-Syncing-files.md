@@ -1,8 +1,8 @@
-## Syncing with OTTR
+## OTTR Changes ➡️ AnVIL_Template
 
 OTTR changes are pushed to this repositort (AnVIL_Template) via PR. These changes should be checked and merged into `main` prior to doing any syncs to downstream AnVIL repos.
 
-## Syncing with courses derived from AnVIL Template
+## AnVIL Template ➡️ Downstream Repositories
 
 _Testing your Sync_
 
