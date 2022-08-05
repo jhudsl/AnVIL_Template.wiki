@@ -50,4 +50,4 @@ Make sure you link to the website where your course is being rendered. For examp
 
 Finally, you'll want to tag your repository with the `anvil` topic. You should also add any other relevant topics here, as they will be listed in the Collection table!
 
-![Add a description to the repository.](https://raw.githubusercontent.com/jhudsl/AnVIL_Template/main/resources/screenshots/repo-topics.png)
+![Add a description to the repository.](https://raw.githubusercontent.com/jhudsl/AnVIL_Template/main/resources/screenshots/repo-tags.png)
