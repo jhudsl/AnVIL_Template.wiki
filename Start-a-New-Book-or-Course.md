@@ -5,9 +5,7 @@ Adapted from the [OTTR wiki](https://github.com/jhudsl/OTTR_Template/wiki)
 In the upper right of the [landing page for this repository](https://github.com/jhudsl/OTTR_Template/tree/1.8), click the green `Use this template` button and follow the steps to set up your course's GitHub repository.
 
 <br>
-
 ![Where is the `Use this template` button?](https://raw.githubusercontent.com/jhudsl/AnVIL_Template/main/resources/screenshots/use-this-template.png)
-
 <br><br>
 
 Upon creating your repository, issues for getting your course started will be automatically filed in your repository. Go to `Issues` and you can follow them along to get set up. 
@@ -28,9 +26,9 @@ To enroll in these automatic update pull requests, the new course's repository n
 
 1. Go to the [`.github/sync.yml`](https://github.com/jhudsl/AnVIL_Template/edit/main/.github/sync.yml) of the AnVIL_Template repository.
 1. Add your repository's name where it says `#NEW REPO HERE#`, being careful to indent the same amount as the other repositories listed.
-![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/edit-sync.yml.png)
+<br>![](https://raw.githubusercontent.com/jhudsl/AnVIL_Template/main/resources/screenshots/add-repo.png)<br>
 1. Choose `Create a new branch for this commit and start a pull request.` Name the branch what you like.
-![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/add-repo-sync.png)
+<br>![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/commit-change.png)<br>
 1. Name the commit `Add new repository to sync`
 1. Click `Propose changes`.
 1. [See this guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) for any questions you have about creating a pull request from your forked repository.
