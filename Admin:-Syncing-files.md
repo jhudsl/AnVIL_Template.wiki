@@ -1,4 +1,4 @@
-## OTTR Changes ➡️ AnVIL_Template
+## OTTR ➡️ AnVIL_Template
 
 OTTR changes are pushed to this repositort (AnVIL_Template) via PR. These changes should be checked and merged into `main` prior to doing any syncs to downstream AnVIL repos.
 
