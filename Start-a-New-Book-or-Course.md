@@ -25,10 +25,10 @@ Whenever this repository has a new release, a pull request will be filed automat
 To enroll in these automatic update pull requests, the new course's repository name will need to be added to this file in the original template
 
 1. Go to the [`.github/sync.yml`](https://github.com/jhudsl/AnVIL_Template/edit/main/.github/sync.yml) of the AnVIL_Template repository.
-1. Add your repository's name where it says `#NEW REPO HERE#`, being careful to indent the same amount as the other repositories listed.
-<br>![](https://raw.githubusercontent.com/jhudsl/AnVIL_Template/main/resources/screenshots/add-repo.png)<br>
-1. Choose `Create a new branch for this commit and start a pull request.` Name the branch what you like.
-<br>![](https://raw.githubusercontent.com/jhudsl/OTTR_Template/main/resources/screenshots/commit-change.png)<br>
+1. Add your repository's name where it says `#NEW REPO HERE#`, being careful to indent the same amount as the other repositories listed.  
+<br>![](https://raw.githubusercontent.com/jhudsl/AnVIL_Template/main/resources/screenshots/add-repo.png)<br>  
+1. Choose `Create a new branch for this commit and start a pull request.` Name the branch what you like.  
+<br>![](https://raw.githubusercontent.com/jhudsl/AnVIL_Template/main/resources/screenshots/commit-change.png)<br>  
 1. Name the commit `Add new repository to sync`
 1. Click `Propose changes`.
 1. [See this guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) for any questions you have about creating a pull request from your forked repository.
