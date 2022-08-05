@@ -8,7 +8,7 @@ In the upper right of the [landing page for this repository](https://github.com/
 
 ![Where is the `Use this template` button?](https://raw.githubusercontent.com/jhudsl/AnVIL_Template/main/resources/screenshots/use-this-template.png)
 
-<br>
+<br><br>
 
 Upon creating your repository, issues for getting your course started will be automatically filed in your repository. Go to `Issues` and you can follow them along to get set up. 
 
