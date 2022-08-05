@@ -1,6 +1,6 @@
 ## Adding the AnVIL Collection to your course
 
-The AnVIL Collection is a library of AnVIL related courses already built into this template. It is rendered from on `Index.Rmd` using the following markdown and R code:
+The AnVIL Collection is an auto-generating library of AnVIL related courses. The functionality is already built into this template. It is rendered from on `Index.Rmd` using the following markdown and R code:
 
 ```
 ## AnVIL Collection {-}
