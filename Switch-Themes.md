@@ -7,4 +7,4 @@ To use any of the other built-in styles, you will need to swap out two files:
 - `_output.yml`
 - `index.Rmd`
 
-Look in the `style-sets` directory for the style you want to use.  Then copy the corresponding files out of the style-set directory into the root directory, replacing the existing files.
+Look in the `style-sets` directory for the style you want to use.  Then copy the corresponding files out of the `style-sets` directory into the root directory, replacing the existing files.
