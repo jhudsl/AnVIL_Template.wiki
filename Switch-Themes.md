@@ -1,6 +1,6 @@
 The `AnVIL Template` includes preset styles for different AnVIL sub-projects.
 
-To use the standard AnVIL style, you do not need to do anything.
+The standard AnVIL style is provided by default, and you do not need to do anything.
 
 To use any of the other built in styles, you will need to swap out two files:
 
