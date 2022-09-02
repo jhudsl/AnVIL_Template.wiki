@@ -8,11 +8,15 @@ This directory should contain your version of the following files:
 - [dasl_thin_main_image.png](https://github.com/jhudsl/AnVIL_Template/blob/main/assets/AnVIL_style/dasl_thin_main_image.png)
 - [footer.html](https://github.com/jhudsl/AnVIL_Template/blob/main/assets/AnVIL_style/footer.html)
 - [logo-anvil.png](https://github.com/jhudsl/AnVIL_Template/blob/main/assets/AnVIL_style/logo-anvil.png)
-- [style.css](https://github.com/jhudsl/AnVIL_Template/blob/main/assets/AnVIL_style/style.css)
+- [style.css](https://github.com/jhudsl/AnVIL_Template/blob/main/assets/AnVIL_style/style.css) (see notes below for additional details)
 
 A good place to start is by making a copy of the versions in the default `AnVIL_style` directory, and then modifying them as needed for your own style.
 
 ## 2. Create a subdirectory in `style-sets`
+
+This directory should contain your version of the following files:
+- [_output.yml](https://github.com/jhudsl/AnVIL_Template/blob/main/_output.yml)
+- [index.Rmd](https://github.com/jhudsl/AnVIL_Template/blob/main/index.Rmd)
 
 ## 3. Add your style to `sync.yml`
 
