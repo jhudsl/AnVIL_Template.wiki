@@ -13,12 +13,12 @@ Upon creating your repository, issues for getting your course started will be au
 
 ### Follow the [OTTR setup guide](https://github.com/jhudsl/OTTR_Template/wiki/Start-a-new-course)
 
-Follow the steps in the OTTR guide to set up your book or course, including enrolling your repository to receive updates from OTTR.
+Follow the steps in the OTTR guide to set up your book or course, but do not enroll you repository for OTTR updates.
 
 
 ### Enroll your repository for AnVIL updates
 
-In addition to receiving updates from OTTR, you can receive updates from this AnVIL_Template repository.  By enrolling for updates you can make sure your book or course always has the latest version of any AnVIL-specific styling and customizations.  This helps maintain a consistent look and feel across all AnVIL books and courses, and enables you to make use of updated workflows.
+Enroll you repository to receive updates from this AnVIL_Template repository.  By enrolling for updates you can make sure your book or course always has the latest version of any AnVIL-specific styling and customizations.  This helps maintain a consistent look and feel across all AnVIL books and courses, and enables you to make use of up-to-date workflows.
 
 Whenever this repository has a new release, a pull request will be filed automatically to any downstream repositories that have registered for updates from this template.  You can then incorporate the updates (or not) at your convenience.
 
