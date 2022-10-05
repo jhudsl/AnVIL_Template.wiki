@@ -11,7 +11,7 @@ In the upper right of the [landing page for this repository](https://github.com/
 Upon creating your repository, issues for getting your course started will be automatically filed in your repository. Go to `Issues` and you can follow them along to get set up. 
 
 
-### Follow the [OTTR setup guide](https://github.com/jhudsl/OTTR_Template/wiki/Start-a-new-course)
+### Follow the [OTTR setup guide](https://www.ottrproject.org/getting_started.html#starting-a-new-ottr-course)
 
 Follow the steps in the OTTR guide to set up your book or course, but do not enroll you repository for OTTR updates.
 
